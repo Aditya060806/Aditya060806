@@ -27,23 +27,12 @@ I build **AI agents, voice-controlled systems, zero-knowledge infrastructure, an
 
 ### Selected Work
 
-**[Brutus](https://github.com/Aditya060806/Brutus)** — AI orchestration engine with voice control, multiple coding agents and an offline NPU voice loop. [[live](https://www.brutus.live/)]<br>
-`Electron` · `TypeScript` · `ONNX` · `Whisper` · `Arduino`
-
-**[WebScope](https://github.com/Aditya060806/WebScope)** — lets AI agents browse the web as compact text grids instead of screenshots. [[live](https://www.webscope.in/)]<br>
-`Node.js` · `Playwright` · `Python` · `Redis`
-
-**[Ciphera](https://github.com/Aditya060806/Ciphera)** — zero-knowledge KYC for Algorand with in-browser proofs. [[live](https://ciphera-kyc.vercel.app/)]<br>
-`Circom` · `snarkjs` · `FastAPI` · `React`
-
-**[ScanBorn](https://github.com/Aditya060806/ScanBorn)** — turns a room scan into a simulation-validated rover mission. [[live](https://scanborn-one.vercel.app)]<br>
-`Python` · `Three.js` · `Kotlin` · `ESP32`
-
-**[Engram](https://github.com/Aditya060806/Engram)** — self-organizing memory layer that knows what to keep and forget. [[live](https://engram1002.vercel.app)]<br>
-`TypeScript`
-
-**[Keystone](https://github.com/Aditya060806/keystone-auth)** — passwordless auth with one-time codes and passkeys. [[live](https://keystone-auth.vercel.app)]<br>
-`Next.js` · `TypeScript` · `PostgreSQL` · `WebAuthn`
+- **[Brutus](https://github.com/Aditya060806/Brutus)** · Multi-agent orchestration engine with tool calling, policy guardrails and on-device NPU inference. [[live](https://www.brutus.live/)]
+- **[WebScope](https://github.com/Aditya060806/WebScope)** · Token-efficient browser infrastructure for AI agents (Playwright, REST API, LangChain, npm). [[live](https://www.webscope.in/)]
+- **[Ciphera](https://github.com/Aditya060806/Ciphera)** · Zero-knowledge KYC on Algorand with Groth16 zk-SNARKs, smart contracts and SDKs. [[live](https://ciphera-kyc.vercel.app/)]
+- **[ScanBorn](https://github.com/Aditya060806/ScanBorn)** · Robotics pipeline: 3D digital twin, path planning, int8 edge ML and ESP32 deployment. [[live](https://scanborn-one.vercel.app)]
+- **[Engram](https://github.com/Aditya060806/Engram)** · Long-term agent memory with knowledge graphs, MCP tools, FastAPI and PGVector. [[live](https://engram1002.vercel.app)]
+- **[Keystone](https://github.com/Aditya060806/keystone-auth)** · Passwordless auth with WebAuthn passkeys, OTP and single-device sessions (Next.js, PostgreSQL). [[live](https://keystone-auth.vercel.app)]
 
 ### Packages
 
