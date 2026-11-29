@@ -43,17 +43,17 @@ I build **AI agents, voice-controlled systems, zero-knowledge infrastructure, an
 - **[summon-open](https://www.npmjs.com/package/summon-open)** · Open URLs, files and apps from one cross-platform command · `npm i -g summon-open`
 - **[casting-cli](https://www.npmjs.com/package/casting-cli)** · Zero-config React CLI for components, hooks and contexts · `npm i -g casting-cli`
 
-### Open Source
+### Open Source & Programs
 
-I contribute across AI, cloud native, Python and developer tooling, with pull requests to [cognee](https://github.com/search?q=author%3AAditya060806+is%3Apr+repo%3Atopoteretes%2Fcognee&type=pullrequests), [Jenkins](https://github.com/search?q=author%3AAditya060806+is%3Apr+repo%3Ajenkinsci%2Fjenkins&type=pullrequests), [Headlamp](https://github.com/search?q=author%3AAditya060806+is%3Apr+repo%3Akubernetes-sigs%2Fheadlamp&type=pullrequests), [Submitty](https://github.com/search?q=author%3AAditya060806+is%3Apr+repo%3ASubmitty%2FSubmitty&type=pullrequests), [Django](https://github.com/search?q=author%3AAditya060806+is%3Apr+repo%3Adjango%2Fdjango&type=pullrequests), [pandas](https://github.com/search?q=author%3AAditya060806+is%3Apr+repo%3Apandas-dev%2Fpandas&type=pullrequests), [Apache Arrow](https://github.com/search?q=author%3AAditya060806+is%3Apr+repo%3Aapache%2Farrow&type=pullrequests), [scikit-learn](https://github.com/search?q=author%3AAditya060806+is%3Apr+repo%3Ascikit-learn%2Fscikit-learn&type=pullrequests), [minikube](https://github.com/search?q=author%3AAditya060806+is%3Apr+repo%3Akubernetes%2Fminikube&type=pullrequests), [Temporal](https://github.com/search?q=author%3AAditya060806+is%3Apr+repo%3Atemporalio%2Ftemporal&type=pullrequests) and [more](https://github.com/search?q=author%3AAditya060806+is%3Apr+-user%3AAditya060806&type=pullrequests). The work spans security hardening, bug fixes and documentation, including SSRF protection for URL ingestion in cognee.
+- **[cognee](https://github.com/topoteretes/cognee)** · Contributor · SSRF protection for URL ingestion · [merged PR](https://github.com/topoteretes/cognee/pull/3815)
+- **[4 merged PRs](https://github.com/search?q=author%3AAditya060806+is%3Apr+is%3Amerged+repo%3Atopoteretes%2Fcognee+repo%3Ajenkinsci%2Fjenkins+repo%3Akubernetes-sigs%2Fheadlamp+repo%3ASubmitty%2FSubmitty&type=pullrequests)** across **4 major repos** · cognee, Jenkins, Headlamp (Kubernetes SIGs), Submitty
+- **[25+ open PRs](https://github.com/search?q=author%3AAditya060806+is%3Apr+is%3Aopen+-user%3AAditya060806&type=pullrequests)** · Django, pandas, Apache Arrow, scikit-learn, minikube, Temporal & more
 
-### Recognition
-
-- **AWS & Kiro Credit Program** · Selected and awarded $5,000 in AWS credits
+- 🏆 **AWS & Kiro Credit Program** · Selected and awarded **$5,000 in AWS credits**
+- ***Open to internships, freelance & collaborations***
 
 ---
 
 <div align="center">
-  B.E. Computer Science, Chandigarh University ('28) · <a href="https://github.com/Aditya060806?tab=repositories">All repositories</a><br>
-  <b><i>Open to internships, freelance & collaborations</i></b>
+  B.E. Computer Science, Chandigarh University ('28) · <a href="https://github.com/Aditya060806?tab=repositories">All repositories</a>
 </div>
