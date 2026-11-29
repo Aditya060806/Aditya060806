@@ -25,13 +25,6 @@
 
 I build **AI agents, voice-controlled systems, zero-knowledge infrastructure, and production web & mobile apps.** 12+ products shipped and live.
 
-▸ **Selected** · **AWS & Kiro Credit Program** · **$5,000 in AWS credits**<br>
-▸ **Open Source Contributor** · [cognee](https://github.com/topoteretes/cognee/pull/3815) · SSRF protection for URL ingestion<br>
-▸ **[4 merged pull requests](https://github.com/search?q=author%3AAditya060806+is%3Apr+is%3Amerged+repo%3Atopoteretes%2Fcognee+repo%3Ajenkinsci%2Fjenkins+repo%3Akubernetes-sigs%2Fheadlamp+repo%3ASubmitty%2FSubmitty&type=pullrequests)** · cognee, Jenkins, Headlamp (Kubernetes SIGs), Submitty<br>
-▸ **[25+ open pull requests](https://github.com/search?q=author%3AAditya060806+is%3Apr+is%3Aopen+-user%3AAditya060806&type=pullrequests)** · Django, pandas, Apache Arrow, scikit-learn, minikube, Temporal<br>
-▸ **Creator & Maintainer** · [6 npm packages](#packages) · including webscope, ciphera-sdk and harvest-scan<br>
-▸ ***Open to internships, freelance & collaborations***<br>
-
 ### Selected Work
 
 - **[Brutus](https://github.com/Aditya060806/Brutus)** · Multi-agent orchestration engine with tool calling, policy guardrails and on-device NPU inference. [[live](https://www.brutus.live/)]
@@ -49,6 +42,13 @@ I build **AI agents, voice-controlled systems, zero-knowledge infrastructure, an
 - **[maestro-devops](https://www.npmjs.com/package/maestro-devops)** · AI-assisted dev workflows, code quality and deployment automation · `npm i -g maestro-devops`
 - **[summon-open](https://www.npmjs.com/package/summon-open)** · Open URLs, files and apps from one cross-platform command · `npm i -g summon-open`
 - **[casting-cli](https://www.npmjs.com/package/casting-cli)** · Zero-config React CLI for components, hooks and contexts · `npm i -g casting-cli`
+
+▸ **Selected** · **AWS & Kiro Credit Program** · **$5,000 in AWS credits**<br>
+▸ **Open Source Contributor** · [cognee](https://github.com/topoteretes/cognee/pull/3815) · SSRF protection for URL ingestion<br>
+▸ **[4 merged pull requests](https://github.com/search?q=author%3AAditya060806+is%3Apr+is%3Amerged+repo%3Atopoteretes%2Fcognee+repo%3Ajenkinsci%2Fjenkins+repo%3Akubernetes-sigs%2Fheadlamp+repo%3ASubmitty%2FSubmitty&type=pullrequests)** · cognee, Jenkins, Headlamp (Kubernetes SIGs), Submitty<br>
+▸ **[25+ open pull requests](https://github.com/search?q=author%3AAditya060806+is%3Apr+is%3Aopen+-user%3AAditya060806&type=pullrequests)** · Django, pandas, Apache Arrow, scikit-learn, minikube, Temporal<br>
+▸ **Creator & Maintainer** · [6 npm packages](#packages) · including webscope, ciphera-sdk and harvest-scan<br>
+▸ ***Open to internships, freelance & collaborations***<br>
 
 ---
 
