@@ -45,8 +45,8 @@ I build **AI agents, voice-controlled systems, zero-knowledge infrastructure, an
 
 ▸ **Selected** · **AWS & Kiro Credit Program** · **$5,000 in AWS credits**<br>
 ▸ **Open Source Contributor** · [cognee](https://github.com/topoteretes/cognee/pull/3815) · SSRF protection for URL ingestion<br>
-▸ **[4 merged pull requests](https://github.com/search?q=author%3AAditya060806+is%3Apr+is%3Amerged+repo%3Atopoteretes%2Fcognee+repo%3Ajenkinsci%2Fjenkins+repo%3Akubernetes-sigs%2Fheadlamp+repo%3ASubmitty%2FSubmitty&type=pullrequests)** · cognee, Jenkins, Headlamp (Kubernetes SIGs), Submitty<br>
-▸ **[25+ open pull requests](https://github.com/search?q=author%3AAditya060806+is%3Apr+is%3Aopen+-user%3AAditya060806&type=pullrequests)** · Django, pandas, Apache Arrow, scikit-learn, minikube, Temporal<br>
+▸ **[6 merged pull requests](https://github.com/search?q=author%3AAditya060806+is%3Apr+is%3Amerged+repo%3Atopoteretes%2Fcognee+repo%3Ajenkinsci%2Fjenkins+repo%3Akubernetes-sigs%2Fheadlamp+repo%3Aantrea-io%2Fantrea+repo%3Aaccordproject%2Fconcerto-codegen+repo%3ASubmitty%2FSubmitty&type=pullrequests)** · cognee, Jenkins, Headlamp (Kubernetes SIGs), Antrea, Accord Project, Submitty<br>
+▸ **[30 open pull requests](https://github.com/search?q=author%3AAditya060806+is%3Apr+is%3Aopen+-user%3AAditya060806+-repo%3Ariyaraj20062003-pixel%2FBurnout-ai&type=pullrequests)** across **20+ organizations** · Django, pandas, Apache Arrow, Apache Iggy, scikit-learn, Kubernetes, Temporal & more<br>
 ▸ **Creator & Maintainer** · [6 npm packages](#packages) · including webscope, ciphera-sdk and harvest-scan<br>
 ▸ ***Open to internships, freelance & collaborations***<br>
 
