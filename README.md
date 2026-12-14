@@ -49,9 +49,3 @@ I build **AI agents, voice-controlled systems, zero-knowledge infrastructure, an
 ▸ **[32 open pull requests](https://github.com/search?q=author%3AAditya060806+is%3Apr+is%3Aopen+-user%3AAditya060806+-repo%3Ariyaraj20062003-pixel%2FBurnout-ai&type=pullrequests)** across **20 organizations** · Django, pandas, Apache Arrow, scikit-learn, Kubernetes, Temporal, Rust & more<br>
 ▸ **Creator & Maintainer** · [6 npm packages](#packages) · including webscope, ciphera-sdk and harvest-scan<br>
 ▸ ***Open to internships, freelance & collaborations***<br>
-
----
-
-<div align="center">
-  B.E. Computer Science, Chandigarh University ('28) · <a href="https://github.com/Aditya060806?tab=repositories">All repositories</a>
-</div>
