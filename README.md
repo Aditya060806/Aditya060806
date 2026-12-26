@@ -38,14 +38,16 @@ I build **AI agents, voice-controlled systems, zero-knowledge infrastructure, an
 
 - **[webscope](https://www.npmjs.com/package/webscope)** · Text-grid web renderer for AI agents: browse without screenshots · `npm i -g webscope`
 - **[ciphera-sdk](https://www.npmjs.com/package/ciphera-sdk)** · ZK KYC for Algorand: browser proofs, on-chain verification · `npm i ciphera-sdk` · also on [PyPI](https://pypi.org/project/ciphera/)
-- **[harvest-scan](https://www.npmjs.com/package/harvest-scan)** · Plugin-driven security & code-quality scanner: 0–100 score, SARIF, autofix, GitHub Action · `npm i -g harvest-scan`
+- **[harvest-scan](https://www.npmjs.com/package/harvest-scan)** · Plugin-driven security & code-quality scanner: 0-100 score, SARIF, autofix, GitHub Action · `npm i -g harvest-scan`
 - **[maestro-devops](https://www.npmjs.com/package/maestro-devops)** · AI-assisted dev workflows, code quality and deployment automation · `npm i -g maestro-devops`
 - **[summon-open](https://www.npmjs.com/package/summon-open)** · Open URLs, files and apps from one cross-platform command · `npm i -g summon-open`
 - **[casting-cli](https://www.npmjs.com/package/casting-cli)** · Zero-config React CLI for components, hooks and contexts · `npm i -g casting-cli`
 
+### Open Source
+
+▸ **[35 merged pull requests](https://github.com/search?q=author%3AAditya060806+is%3Apr+is%3Amerged&type=pullrequests)** · 25 across external orgs: OpenMS (4), stdlib (2), Keploy, Kubernetes SIGs, cognee, Submitty, AOSSIE, Accord Project & more<br>
+▸ **[36 open pull requests](https://github.com/search?q=author%3AAditya060806+is%3Apr+is%3Aopen+-user%3AAditya060806&type=pullrequests)** across 20+ organizations · OpenMS, pandas, Apache Arrow, Apache Commons CSV, Zulip, Rocket.Chat, FOSSASIA, OpenFoodFacts, Darnit & more<br>
+▸ **Current focus** · [OpenVerifiableLLM](https://github.com/AOSSIE-Org/OpenVerifiableLLM) (AOSSIE, GSoC track) and VideoLAN VLC (first MR in preparation)<br>
 ▸ **Selected** · **AWS & Kiro Credit Program** · **$5,000 in AWS credits**<br>
-▸ **Open Source Contributor** · [cognee](https://github.com/topoteretes/cognee/pull/3815) · SSRF protection for URL ingestion<br>
-▸ **[24 merged pull requests](https://github.com/search?q=author%3AAditya060806+is%3Apr+is%3Amerged+repo%3Atopoteretes%2Fcognee+repo%3Ajenkinsci%2Fjenkins+repo%3Akubernetes-sigs%2Fheadlamp+repo%3Aantrea-io%2Fantrea+repo%3Aaccordproject%2Fconcerto-codegen+repo%3ASubmitty%2FSubmitty+repo%3Astdlib-js%2Fstdlib+repo%3APriyanshu-byte-coder%2Fdevtrack+repo%3Azachisit%2Fjuly-backtester+repo%3AAOSSIE-Org%2FGitcord-GithubDiscordBot+repo%3Aapache%2Fcommons-csv+repo%3AOpenMS%2FOpenMS+repo%3AOpenMS%2FOpenMS-benchmarking+repo%3Afossasia%2Fvoxbento+repo%3Akeploy%2Fdocs+repo%3Aopeneverest%2Fhelm-charts+repo%3Adarnitdevorg%2Fdarnit&type=pullrequests)** · cognee, Jenkins, Apache Commons, Headlamp (Kubernetes SIGs), Antrea, Accord Project, OpenMS, Submitty, stdlib, AOSSIE & more<br>
-▸ **[50 open pull requests](https://github.com/search?q=author%3AAditya060806+is%3Apr+is%3Aopen+-user%3AAditya060806+-repo%3Ariyaraj20062003-pixel%2FBurnout-ai&type=pullrequests)** across **30 organizations** · Django, pandas, Apache Arrow, scikit-learn, Kubernetes, Temporal, Rust, Rocket.Chat, Electrum & more<br>
 ▸ **Creator & Maintainer** · [6 npm packages](#packages) · including webscope, ciphera-sdk and harvest-scan<br>
 ▸ ***Open to internships, freelance & collaborations***<br>
