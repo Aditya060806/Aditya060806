@@ -45,8 +45,8 @@ I build **AI agents, voice-controlled systems, zero-knowledge infrastructure, an
 
 ### Open Source
 
-▸ **[35 merged pull requests](https://github.com/search?q=author%3AAditya060806+is%3Apr+is%3Amerged&type=pullrequests)** · 25 across external orgs: OpenMS (4), stdlib (2), Keploy, Kubernetes SIGs, cognee, Submitty, AOSSIE, Accord Project & more<br>
-▸ **[36 open pull requests](https://github.com/search?q=author%3AAditya060806+is%3Apr+is%3Aopen+-user%3AAditya060806&type=pullrequests)** across 20+ organizations · OpenMS, pandas, Apache Arrow, Apache Commons CSV, Zulip, Rocket.Chat, FOSSASIA, OpenFoodFacts, Darnit & more<br>
+▸ **[41 merged pull requests](https://github.com/search?q=author%3AAditya060806+is%3Apr+is%3Amerged&type=pullrequests)** · 30 across external orgs: OpenMS (4), stdlib (2), AOSSIE (2), Darnit (2), Apache Commons CSV, FOSSASIA, Keploy, Kubernetes SIGs, cognee, Submitty, Accord Project & more<br>
+▸ **[50 open pull requests](https://github.com/search?q=author%3AAditya060806+is%3Apr+is%3Aopen+-user%3AAditya060806&type=pullrequests)** across 30 organizations · OpenMS, pandas, Apache Arrow, Apache Commons Text, Zulip, Rocket.Chat, Electrum, OpenFoodFacts, Cloud Custodian & more<br>
 ▸ **Current focus** · [OpenVerifiableLLM](https://github.com/AOSSIE-Org/OpenVerifiableLLM) (AOSSIE, GSoC track) and VideoLAN VLC (first MR in preparation)<br>
 ▸ **Selected** · **AWS & Kiro Credit Program** · **$5,000 in AWS credits**<br>
 ▸ **Creator & Maintainer** · [6 npm packages](#packages) · including webscope, ciphera-sdk and harvest-scan<br>
